@@ -1,0 +1,6 @@
+{
+  "name": "FlipAudio",
+  "description": "Swap left and right audio channels in real time for gaming headsets with Quick Settings controls, Bluetooth low-latency tuning, and live codec monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

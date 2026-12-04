@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FlipAudio</string>
+    <string name="notification_channel_name">Audio Channel Swap</string>
+    <string name="notification_channel_desc">Persistent controls for live L/R channel swapping and low-latency audio routing</string>
+    <string name="qs_tile_label">FlipAudio Swap</string>
+    <string name="qs_tile_swapped">Swapped (R ↔ L)</string>
+    <string name="qs_tile_normal">Normal (L → L)</string>
+
+    <string name="nav_routing">Routing</string>
+    <string name="nav_codec">Latency &amp; Codec</string>
+    <string name="nav_test">Audio Test</string>
+
+    <string name="action_start_engine">Enable Channel Swap</string>
+    <string name="action_stop_engine">Stop Audio Engine</string>
+    <string name="action_swap_channels">Swap L ↔ R</string>
+    <string name="action_normal_channels">Normal L / R</string>
+    <string name="action_open_bt_settings">Open Bluetooth Settings</string>
+    <string name="action_open_sound_settings">Open Sound Settings</string>
+
+    <string name="cd_headset_icon">Connected audio output device</string>
+    <string name="cd_channel_diagram">Stereo left and right audio channel routing diagram</string>
+    <string name="cd_swap_toggle">Toggle left and right stereo channel swap</string>
+    <string name="cd_test_left">Play left channel directional audio test</string>
+    <string name="cd_test_right">Play right channel directional audio test</string>
+    <string name="cd_test_footsteps">Play alternating footstep stereo calibration</string>
+    <string name="cd_test_sweep">Play 360 degree stereo sweep</string>
+</resources>
